@@ -4,19 +4,28 @@
 #include <iostream>
 using namespace std;
 
+class MyClass {
+public:
+	int firstNumber;
+	int secondNumber;
+	int repeat;
+	int choose;
+private:
+	int y;
+};
+
 int main()
 {
-	int num;
-	int num2;
-	cout << "Enter Number 1: ";
-	cin >> num;
-	cout << "Enter Number 2: ";
-	cin >> num2;
+	MyClass obj;
 
-	int sum = num + num2;
+	cout << "Enter Number 1: ";
+	cin >> obj.firstNumber;
+	cout << "Enter Number 2: ";
+	cin >> obj.secondNumber;
+
+	int sum = obj.firstNumber + obj.secondNumber;
 	cout <<"total sum : " << sum << "\n";
 	cout << endl;
-
 
 	if (sum > 10) {
 		cout << "sum is more than 10\n";
@@ -25,11 +34,10 @@ int main()
 		cout << "sum is less than 10\n";
 	}
 
-	int repeat;
 	cout << "input repeat :";
-	cin >> repeat;
+	cin >> obj.repeat;
 
-	for (int i = 0; i < repeat; i++)
+	for (int i = 0; i < obj.repeat; i++)
 	{
 		cout << i;
 		cout << endl;
@@ -38,10 +46,9 @@ int main()
 
 	cout << "input from 1 to 3 : ";
 
-	int choose;
-	cin >> choose;
+	cin >> obj.choose;
 
-	switch (choose) {
+	switch (obj.choose) {
 		case 1:
 			cout << "you choose 1";
 			break;
@@ -64,6 +71,8 @@ int main()
 
 	return 0;
 }
+
+
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu
